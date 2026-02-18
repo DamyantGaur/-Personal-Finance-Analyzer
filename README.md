@@ -1,4 +1,4 @@
-# 💰 Personal Finance Analyzer
+# Personal Finance Analyzer
 
 AI-powered tool to analyze your bank statements and get spending insights, savings analysis, and budget forecasts.
 
