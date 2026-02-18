@@ -1,23 +1,23 @@
-# Personal Finance Analyzer
+ Personal Finance Analyzer
 
 AI-powered tool to analyze your bank statements and get spending insights, savings analysis, and budget forecasts.
 
-## Features
+Features
 
-- ** CSV Upload** — Smart auto-detection of Date, Description, Amount columns
-- ** ML Categorization** — Auto-categorize expenses using keyword rules + Naive Bayes ML
-- ** Savings Analysis** — Monthly income vs expense trends, savings rate tracking
-- ** Smart Suggestions** — 50/30/20 budget benchmarking, spending spike alerts, recurring expense detection
-- ** Budget Forecasting** — Linear regression projections with confidence intervals
+-  CSV Upload — Smart auto-detection of Date, Description, Amount columns
+-  ML Categorization — Auto-categorize expenses using keyword rules + Naive Bayes ML
+-  Savings Analysis — Monthly income vs expense trends, savings rate tracking
+-  Smart Suggestions — 50/30/20 budget benchmarking, spending spike alerts, recurring expense detection
+-  Budget Forecasting — Linear regression projections with confidence intervals
 
-## Quick Start
+ Quick Start
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Project Structure
+Project Structure
 
 ```
 personal-finance-analyzer/
@@ -36,7 +36,7 @@ personal-finance-analyzer/
     └── forecaster.py       # Budget projections
 ```
 
-## Supported CSV Formats
+ Supported CSV Formats
 
 | Column | Accepted Names |
 |--------|---------------|
@@ -45,7 +45,7 @@ personal-finance-analyzer/
 | Amount | amount, value, debit/credit |
 | Type | type, transaction_type, cr/dr |
 
-## Tech Stack
+Tech Stack
 
 - **Python** + **Pandas** — Data processing
 - **scikit-learn** — ML classification (TF-IDF + Naive Bayes)
