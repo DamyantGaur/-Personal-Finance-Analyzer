@@ -4,11 +4,11 @@ AI-powered tool to analyze your bank statements and get spending insights, savin
 
 ## Features
 
-- **📄 CSV Upload** — Smart auto-detection of Date, Description, Amount columns
-- **🏷️ ML Categorization** — Auto-categorize expenses using keyword rules + Naive Bayes ML
-- **💰 Savings Analysis** — Monthly income vs expense trends, savings rate tracking
-- **💡 Smart Suggestions** — 50/30/20 budget benchmarking, spending spike alerts, recurring expense detection
-- **🔮 Budget Forecasting** — Linear regression projections with confidence intervals
+- ** CSV Upload** — Smart auto-detection of Date, Description, Amount columns
+- ** ML Categorization** — Auto-categorize expenses using keyword rules + Naive Bayes ML
+- ** Savings Analysis** — Monthly income vs expense trends, savings rate tracking
+- ** Smart Suggestions** — 50/30/20 budget benchmarking, spending spike alerts, recurring expense detection
+- ** Budget Forecasting** — Linear regression projections with confidence intervals
 
 ## Quick Start
 
