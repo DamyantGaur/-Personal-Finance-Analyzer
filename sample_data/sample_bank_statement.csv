@@ -1,0 +1,153 @@
+Date,Description,Amount,Type
+2025-01-02,Salary Deposit,5500.00,Credit
+2025-01-03,Whole Foods Market,-85.42,Debit
+2025-01-04,Shell Gas Station,-45.00,Debit
+2025-01-05,Netflix Subscription,-15.99,Debit
+2025-01-06,Uber Ride,-22.50,Debit
+2025-01-07,Amazon Purchase,-67.89,Debit
+2025-01-08,Starbucks Coffee,-6.75,Debit
+2025-01-09,Electric Bill Payment,-120.00,Debit
+2025-01-10,Gym Membership,-49.99,Debit
+2025-01-11,Target Shopping,-134.55,Debit
+2025-01-12,Restaurant Dinner,-58.30,Debit
+2025-01-14,Spotify Premium,-9.99,Debit
+2025-01-15,Freelance Payment,1200.00,Credit
+2025-01-16,Walmart Groceries,-92.15,Debit
+2025-01-17,Chevron Gas,-38.75,Debit
+2025-01-18,Doctor Visit Copay,-30.00,Debit
+2025-01-19,Movie Tickets,-28.00,Debit
+2025-01-20,Water Bill,-55.00,Debit
+2025-01-22,Doordash Order,-35.60,Debit
+2025-01-23,Internet Bill,-79.99,Debit
+2025-01-25,Costco Groceries,-156.30,Debit
+2025-01-27,Lyft Ride,-18.40,Debit
+2025-01-28,Phone Bill,-85.00,Debit
+2025-01-30,Rent Payment,-1500.00,Debit
+2025-01-31,ATM Withdrawal,-200.00,Debit
+2025-02-01,Salary Deposit,5500.00,Credit
+2025-02-02,Trader Joes Groceries,-78.90,Debit
+2025-02-03,BP Gas Station,-42.30,Debit
+2025-02-04,Netflix Subscription,-15.99,Debit
+2025-02-05,Amazon Prime,-14.99,Debit
+2025-02-06,Uber Eats,-29.45,Debit
+2025-02-07,Starbucks Coffee,-5.50,Debit
+2025-02-08,Electric Bill Payment,-135.00,Debit
+2025-02-09,Gym Membership,-49.99,Debit
+2025-02-10,Best Buy Electronics,-249.99,Debit
+2025-02-11,Chipotle,-14.25,Debit
+2025-02-12,Spotify Premium,-9.99,Debit
+2025-02-14,Valentines Dinner,-125.00,Debit
+2025-02-15,Freelance Payment,1500.00,Credit
+2025-02-16,Whole Foods Market,-98.45,Debit
+2025-02-17,Shell Gas Station,-40.00,Debit
+2025-02-18,Pharmacy CVS,-22.50,Debit
+2025-02-19,Concert Tickets,-85.00,Debit
+2025-02-20,Water Bill,-55.00,Debit
+2025-02-22,Grubhub Order,-42.80,Debit
+2025-02-23,Internet Bill,-79.99,Debit
+2025-02-25,Walmart Groceries,-110.60,Debit
+2025-02-26,Insurance Payment,-180.00,Debit
+2025-02-27,Lyft Ride,-15.80,Debit
+2025-02-28,Rent Payment,-1500.00,Debit
+2025-03-01,Salary Deposit,5500.00,Credit
+2025-03-02,Aldi Groceries,-65.30,Debit
+2025-03-03,Exxon Gas,-48.50,Debit
+2025-03-04,Netflix Subscription,-15.99,Debit
+2025-03-05,Hulu Subscription,-17.99,Debit
+2025-03-06,Uber Ride,-25.60,Debit
+2025-03-07,Starbucks Coffee,-7.25,Debit
+2025-03-08,Electric Bill Payment,-115.00,Debit
+2025-03-09,Gym Membership,-49.99,Debit
+2025-03-10,H&M Clothing,-89.50,Debit
+2025-03-11,Panera Bread,-16.40,Debit
+2025-03-12,Spotify Premium,-9.99,Debit
+2025-03-14,Sushi Restaurant,-72.00,Debit
+2025-03-15,Freelance Payment,1350.00,Credit
+2025-03-16,Costco Groceries,-142.80,Debit
+2025-03-17,BP Gas Station,-44.00,Debit
+2025-03-18,Dentist Appointment,-75.00,Debit
+2025-03-19,Bowling Night,-32.00,Debit
+2025-03-20,Water Bill,-55.00,Debit
+2025-03-22,Doordash Order,-38.90,Debit
+2025-03-23,Internet Bill,-79.99,Debit
+2025-03-25,Trader Joes,-88.40,Debit
+2025-03-27,Phone Bill,-85.00,Debit
+2025-03-28,Car Maintenance,-320.00,Debit
+2025-03-30,Rent Payment,-1500.00,Debit
+2025-03-31,Dividend Income,45.00,Credit
+2025-04-01,Salary Deposit,5500.00,Credit
+2025-04-02,Whole Foods Market,-92.70,Debit
+2025-04-03,Shell Gas Station,-41.25,Debit
+2025-04-04,Netflix Subscription,-15.99,Debit
+2025-04-05,Disney Plus,-13.99,Debit
+2025-04-06,Uber Ride,-19.80,Debit
+2025-04-07,Starbucks Coffee,-8.50,Debit
+2025-04-08,Electric Bill Payment,-105.00,Debit
+2025-04-09,Gym Membership,-49.99,Debit
+2025-04-10,Nike Store,-145.00,Debit
+2025-04-11,Thai Restaurant,-38.50,Debit
+2025-04-12,Spotify Premium,-9.99,Debit
+2025-04-14,Birthday Dinner Out,-95.00,Debit
+2025-04-15,Freelance Payment,1400.00,Credit
+2025-04-16,Safeway Groceries,-105.20,Debit
+2025-04-17,Chevron Gas,-39.50,Debit
+2025-04-18,Eye Doctor,-50.00,Debit
+2025-04-19,Mini Golf,-24.00,Debit
+2025-04-20,Water Bill,-55.00,Debit
+2025-04-22,Uber Eats,-33.40,Debit
+2025-04-23,Internet Bill,-79.99,Debit
+2025-04-25,Aldi Groceries,-72.35,Debit
+2025-04-27,Phone Bill,-85.00,Debit
+2025-04-28,Tax Refund,890.00,Credit
+2025-04-30,Rent Payment,-1500.00,Debit
+2025-05-01,Salary Deposit,5500.00,Credit
+2025-05-02,Walmart Groceries,-88.60,Debit
+2025-05-03,Marathon Gas,-46.75,Debit
+2025-05-04,Netflix Subscription,-15.99,Debit
+2025-05-05,HBO Max,-15.99,Debit
+2025-05-06,Lyft Ride,-21.30,Debit
+2025-05-07,Starbucks Coffee,-6.25,Debit
+2025-05-08,Electric Bill Payment,-98.00,Debit
+2025-05-09,Gym Membership,-49.99,Debit
+2025-05-10,Amazon Shopping,-178.45,Debit
+2025-05-11,Italian Restaurant,-62.80,Debit
+2025-05-12,Spotify Premium,-9.99,Debit
+2025-05-14,Steakhouse Dinner,-110.00,Debit
+2025-05-15,Freelance Payment,1600.00,Credit
+2025-05-16,Trader Joes,-95.80,Debit
+2025-05-17,Exxon Gas,-43.00,Debit
+2025-05-18,Urgent Care Visit,-100.00,Debit
+2025-05-19,Theme Park Tickets,-150.00,Debit
+2025-05-20,Water Bill,-55.00,Debit
+2025-05-22,Doordash Order,-41.60,Debit
+2025-05-23,Internet Bill,-79.99,Debit
+2025-05-25,Costco Groceries,-165.40,Debit
+2025-05-27,Insurance Payment,-180.00,Debit
+2025-05-28,Phone Bill,-85.00,Debit
+2025-05-30,Rent Payment,-1500.00,Debit
+2025-05-31,Side Gig Payment,350.00,Credit
+2025-06-01,Salary Deposit,5500.00,Credit
+2025-06-02,Kroger Groceries,-79.90,Debit
+2025-06-03,Shell Gas Station,-50.25,Debit
+2025-06-04,Netflix Subscription,-15.99,Debit
+2025-06-05,YouTube Premium,-13.99,Debit
+2025-06-06,Uber Ride,-27.40,Debit
+2025-06-07,Starbucks Coffee,-9.00,Debit
+2025-06-08,Electric Bill Payment,-145.00,Debit
+2025-06-09,Gym Membership,-49.99,Debit
+2025-06-10,Zara Clothing,-112.00,Debit
+2025-06-11,Burger Joint,-19.50,Debit
+2025-06-12,Spotify Premium,-9.99,Debit
+2025-06-14,Fine Dining Anniversary,-185.00,Debit
+2025-06-15,Freelance Payment,1250.00,Credit
+2025-06-16,Whole Foods Market,-108.30,Debit
+2025-06-17,BP Gas Station,-47.00,Debit
+2025-06-18,Prescription Medication,-45.00,Debit
+2025-06-19,Escape Room,-35.00,Debit
+2025-06-20,Water Bill,-60.00,Debit
+2025-06-22,Grubhub Order,-37.50,Debit
+2025-06-23,Internet Bill,-79.99,Debit
+2025-06-25,Walmart Groceries,-125.45,Debit
+2025-06-27,Phone Bill,-85.00,Debit
+2025-06-28,Lyft Ride,-16.90,Debit
+2025-06-30,Rent Payment,-1500.00,Debit
